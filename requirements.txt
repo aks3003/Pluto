@@ -1,0 +1,27 @@
+# Core AI providers
+mistralai>=1.0.0
+openai>=1.0.0
+httpx>=0.25.0
+
+# Telegram bot
+python-telegram-bot>=21.0
+
+# Web API + dashboard
+fastapi>=0.110.0
+uvicorn>=0.27.0
+
+# Database
+aiosqlite>=0.20.0
+
+# Code parsing (tree-sitter codebase intelligence)
+tree-sitter>=0.24.0
+tree-sitter-languages>=1.10.0
+
+# Local semantic search (no API cost)
+sentence-transformers>=3.0.0
+
+# Tokenizer for context budget
+tiktoken>=0.7.0
+
+# Encoding detection
+chardet>=5.0.0

@@ -1,0 +1,78 @@
+# .plutoignore — Files excluded from indexing and LLM context
+# Similar to .gitignore syntax
+
+# Version control
+.git/
+.svn/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.tox/
+
+# Build output
+dist/
+build/
+*.egg-info/
+.next/
+out/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Pluto internal
+.pluto/
+
+# Secrets — NEVER send to LLM
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
+# Binary files
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.ico
+*.svg
+*.woff
+*.woff2
+*.ttf
+*.eot
+*.mp3
+*.mp4
+*.zip
+*.tar.gz
+*.rar
+*.exe
+*.dll
+*.so
+*.dylib
+*.wasm
+*.pdf
+
+# Large data
+*.sqlite
+*.db
+*.csv
+*.parquet
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
